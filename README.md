@@ -5,9 +5,9 @@
 </p> -->
 
 <p align="center">
-  <a href="https://github.com/HarshadL2004">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="frontend/">Application source</a>
+  <a href="https://github.com/HarshadL2004">
+    <img src="https://img.shields.io/badge/GitHub-Harshad--Lohakare-7c3aed?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  </a>
 </p>
 
 ---
