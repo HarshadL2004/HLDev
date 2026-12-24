@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#09090B" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2" />
+  <!-- Geometric H -->
+  <path d="M14 17H20V29H29V17H35V47H29V34.5H20V47H14V17Z" fill="#FFFFFF" />
+  <!-- Geometric L -->
+  <path d="M40 17H46V41.5H54V47H40V17Z" fill="#D4D4D8" />
+</svg>

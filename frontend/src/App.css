@@ -1,0 +1,181 @@
+:root,
+[data-theme="dark"] {
+  --bg-page: #070709;
+  --bg-elevated: #0f0f13;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-card-hover: rgba(255, 255, 255, 0.055);
+  --bg-nav: rgba(10, 10, 14, 0.78);
+  --bg-nav-scrolled: rgba(10, 10, 14, 0.92);
+  --bg-input: rgba(255, 255, 255, 0.04);
+  --bg-modal: #111115;
+  --bg-modal-overlay: rgba(0, 0, 0, 0.8);
+  --bg-footer: rgba(7, 7, 9, 0.9);
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --accent: #ffffff;
+  --accent-secondary: #d4d4d8;
+  --accent-soft: rgba(255, 255, 255, 0.08);
+  --accent-glow: rgba(255, 255, 255, 0.22);
+  --btn-primary-bg: #ffffff;
+  --btn-primary-text: #09090b;
+  --btn-primary-shadow: 0 12px 32px rgba(255, 255, 255, 0.14);
+  --grid-line: rgba(255, 255, 255, 0.045);
+  --spotlight-color: rgba(255, 255, 255, 0.06);
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  --card-shadow-hover: 0 20px 50px rgba(0, 0, 0, 0.65);
+  --invert-dark-icon: brightness(0) invert(1);
+  --status-dot: #22c55e;
+}
+
+[data-theme="light"] {
+  --bg-page: #fafafa;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f4f4f5;
+  --bg-nav: rgba(255, 255, 255, 0.82);
+  --bg-nav-scrolled: rgba(255, 255, 255, 0.96);
+  --bg-input: #f4f4f5;
+  --bg-modal: #ffffff;
+  --bg-modal-overlay: rgba(9, 9, 11, 0.55);
+  --bg-footer: #f4f4f5;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --border-subtle: rgba(9, 9, 11, 0.09);
+  --border-strong: rgba(9, 9, 11, 0.24);
+  --accent: #09090b;
+  --accent-secondary: #3f3f46;
+  --accent-soft: rgba(9, 9, 11, 0.055);
+  --accent-glow: rgba(9, 9, 11, 0.12);
+  --btn-primary-bg: #09090b;
+  --btn-primary-text: #ffffff;
+  --btn-primary-shadow: 0 12px 32px rgba(9, 9, 11, 0.18);
+  --grid-line: rgba(9, 9, 11, 0.05);
+  --spotlight-color: rgba(9, 9, 11, 0.035);
+  --card-shadow: 0 4px 20px rgba(9, 9, 11, 0.05);
+  --card-shadow-hover: 0 20px 45px rgba(9, 9, 11, 0.1);
+  --invert-dark-icon: none;
+  --status-dot: #16a34a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  position: relative;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: var(--bg-page);
+  pointer-events: none;
+  transition: background-color 0.3s ease;
+}
+
+.grid-pattern-global {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 40%, transparent 100%);
+}
+
+.global-spotlight {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.3s ease;
+}
+
+.navbar {
+  position: fixed !important;
+  z-index: 1000 !important;
+}
+
+.hero,
+.about,
+.skills-page,
+.projects,
+.contact,
+.footer {
+  position: relative;
+  z-index: 1;
+}
+
+.hero,
+.about,
+.skills-page,
+.projects,
+.contact {
+  background: transparent !important;
+}
+
+.footer {
+  background: var(--bg-footer) !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+::selection {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+@media (max-width: 768px) {
+  .grid-pattern-global {
+    background-size: 36px 36px;
+  }
+}
+
+.modal-overlay {
+  z-index: 999999;
+}
