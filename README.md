@@ -36,24 +36,6 @@ npm start
 
 The development server opens at [http://localhost:3000](http://localhost:3000).
 
-## Configure the contact form
-
-EmailJS credentials are optional. To enable message delivery, create a `frontend/.env` file:
-
-```env
-REACT_APP_EMAILJS_SERVICE_ID=your_service_id
-REACT_APP_EMAILJS_TEMPLATE_ID=your_template_id
-REACT_APP_EMAILJS_PUBLIC_KEY=your_public_key
-```
-
-Restart the development server after changing environment variables. Without these values, visitors can still reach out through the GitHub link in the contact section.
-
-## Update portfolio content
-
-Edit [`frontend/src/data/PortfolioContent.js`](frontend/src/data/PortfolioContent.js) to update the introduction, skills, projects, contact details, and navigation labels.
-
-Resume PDFs are served from `frontend/public/resumes/`. Replace those files to update the resume downloads.
-
 ## Project layout
 
 ```text
