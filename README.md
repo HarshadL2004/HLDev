@@ -1,8 +1,8 @@
 <h1 align="center">MY PORTFOLIO</h1>
 
-<p align="center">
+<!-- <p align="center">
   Developer portfolio showcasing full-stack projects, AI tools, and QA automation.
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://github.com/HarshadL2004">GitHub</a>
