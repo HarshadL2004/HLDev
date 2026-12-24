@@ -1,4 +1,4 @@
-<h1 align="center">Harshad Lohakare</h1>
+<h1 align="center">MY PORTFOLIO</h1>
 
 <p align="center">
   Developer portfolio showcasing full-stack projects, AI tools, and QA automation.
